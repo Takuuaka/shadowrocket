@@ -1,0 +1,8 @@
+# NAME: DouBan
+# JARVIS self-hosted aggregate (SynlenceRule + blackmatrix7, merged & deduped)
+# UPDATED: 2026-12-01
+# TOTAL: 3
+
+DOMAIN-SUFFIX,douban.com
+DOMAIN-SUFFIX,douban.fm
+DOMAIN-SUFFIX,doubanio.com
