@@ -1,7 +1,7 @@
 # NAME: Nintendo
 # JARVIS self-hosted aggregate (SynlenceRule + blackmatrix7, merged & deduped)
 # UPDATED: 2026-12-01
-# TOTAL: 128
+# TOTAL: 130
 
 DOMAIN-SUFFIX,100classicbooks.com
 DOMAIN-SUFFIX,ac-pocketcamp.com
@@ -130,4 +130,6 @@ DOMAIN-SUFFIX,xenoblade.com
 DOMAIN-SUFFIX,xn--mts47c3w9b1qr.cn
 DOMAIN-SUFFIX,xn--mts47c3w9b1qr.net
 DOMAIN-SUFFIX,yoshisnewisland.com
+DOMAIN-SUFFIX,神奇宝贝.cn
+DOMAIN-SUFFIX,神奇宝贝.net
 IP-CIDR,35.192.0.0/12,no-resolve

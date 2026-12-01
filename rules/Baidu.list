@@ -1,7 +1,7 @@
 # NAME: Baidu
 # JARVIS self-hosted aggregate (SynlenceRule + blackmatrix7, merged & deduped)
 # UPDATED: 2026-12-01
-# TOTAL: 273
+# TOTAL: 287
 
 DOMAIN-SUFFIX,17swan.com
 DOMAIN-SUFFIX,37swan.com
@@ -276,3 +276,17 @@ DOMAIN-SUFFIX,yunjiasussl.com
 DOMAIN-SUFFIX,zuoyebang.cc
 DOMAIN-SUFFIX,zuoyebang.com
 DOMAIN-SUFFIX,zybang.com
+DOMAIN-SUFFIX,好123.cn
+DOMAIN-SUFFIX,好123.公司.cn
+DOMAIN-SUFFIX,好123.网络.cn
+DOMAIN-SUFFIX,小度.中国
+DOMAIN-SUFFIX,百度公司.公司.cn
+DOMAIN-SUFFIX,百度公司.网络
+DOMAIN-SUFFIX,百度公司.网络.cn
+DOMAIN-SUFFIX,百度网站.cn
+DOMAIN-SUFFIX,百度网站.中国
+DOMAIN-SUFFIX,百度网站.公司.cn
+DOMAIN-SUFFIX,网址之家.cn
+DOMAIN-SUFFIX,网址之家.中国
+DOMAIN-SUFFIX,网址之家.公司.cn
+DOMAIN-SUFFIX,网址之家.网络.cn

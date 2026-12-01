@@ -1,7 +1,7 @@
 # NAME: HBO
 # JARVIS self-hosted aggregate (SynlenceRule + blackmatrix7, merged & deduped)
 # UPDATED: 2026-12-01
-# TOTAL: 91
+# TOTAL: 92
 
 DOMAIN-SUFFIX,bcbolthboa-a.akamaihd.net
 DOMAIN-SUFFIX,beforeigners.com
@@ -90,6 +90,7 @@ DOMAIN-SUFFIX,nowe.com
 DOMAIN-SUFFIX,nowe.hk
 DOMAIN-SUFFIX,players.brightcove.net
 DOMAIN-SUFFIX,redbyhbo.com
+DOMAIN-SUFFIX,s3-ap-southeast-1.amazonaws.com
 DOMAIN-SUFFIX,warnermediacdn.com
 DOMAIN-SUFFIX,youboranqs01.com
 USER-AGENT,HBO%20NOW*

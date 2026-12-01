@@ -1,7 +1,7 @@
 # NAME: Spotify
 # JARVIS self-hosted aggregate (SynlenceRule + blackmatrix7, merged & deduped)
 # UPDATED: 2026-12-01
-# TOTAL: 35
+# TOTAL: 36
 
 DOMAIN,audio4-ak-spotify-com.akamaized.net
 DOMAIN,cdn-spotify-experiments.conductrics.com
@@ -33,6 +33,7 @@ DOMAIN-SUFFIX,spotifynewsroom.jp
 DOMAIN-SUFFIX,spotilocal.com
 DOMAIN-SUFFIX,tospotify.com
 DOMAIN-KEYWORD,-spotify-
+DOMAIN-KEYWORD,-spotify-com
 DOMAIN-KEYWORD,spotify
 USER-AGENT,Spotify*
 IP-CIDR,35.186.224.47/32,no-resolve
