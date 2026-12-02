@@ -4,9 +4,9 @@
 
 #!homepage=https://github.com/Takuuaka/shadowrocket
 
-#!version=20261201103118
+#!version=20261202064200
 
-#!updated=2026/12/01 10:31:18 UTC
+#!updated=2026/12/02 06:42:00 UTC
 
 [Rule]
 
@@ -17,6 +17,9 @@ DOMAIN-SUFFIX,cnnic.net,DIRECT
 DOMAIN-SUFFIX,cnnic.net.cn,DIRECT
 DOMAIN-SUFFIX,video.qq.com,DIRECT
 DOMAIN-SUFFIX,v.qq.com,DIRECT
+DOMAIN-SUFFIX,getui.com,DIRECT
+DOMAIN-SUFFIX,getui.net,DIRECT
+DOMAIN-SUFFIX,gepush.com,DIRECT
 
 # Block list (remote rule set, auto-updates when rebuilt):
 RULE-SET,https://raw.githubusercontent.com/Takuuaka/shadowrocket/main/JARVIS-AdBlock.list,REJECT
