@@ -1,8 +1,9 @@
 # NAME: Apple
 # JARVIS self-hosted aggregate (SynlenceRule + blackmatrix7, merged & deduped)
-# UPDATED: 2026-12-01
-# TOTAL: 1911
+# UPDATED: 2026-12-02
+# TOTAL: 1896
 
+HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,Apple
 HOST,notary-submissions-prod.s3-accelerate.amazonaws.com,Apple
 HOST,notary-submissions-prod.s3.us-west-2.amazonaws.com,Apple
 HOST-SUFFIX,100beatscheap.com,Apple
@@ -40,7 +41,6 @@ HOST-SUFFIX,40shopping.com,Apple
 HOST-SUFFIX,4beatsbydre.com,Apple
 HOST-SUFFIX,5beatsbydre.com,Apple
 HOST-SUFFIX,5lml.com,Apple
-HOST-SUFFIX,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,Apple
 HOST-SUFFIX,a0pple.net,Apple
 HOST-SUFFIX,aaagradeheadphones.com,Apple
 HOST-SUFFIX,aanaan.com,Apple
@@ -1569,21 +1569,21 @@ HOST-KEYWORD,buy.itunes.apple.com,Apple
 HOST-KEYWORD,icloud.com.akadns.net,Apple
 HOST-KEYWORD,smp-device,Apple
 HOST-KEYWORD,testflight,Apple
-HOST-WILDCARD,*.*-content.icloud.com.cn,Apple
-HOST-WILDCARD,*.apple.*,Apple
-HOST-WILDCARD,*.apple.com.*,Apple
-HOST-WILDCARD,*.appleworldwidedeveloper.*.net,Apple
-HOST-WILDCARD,*.imac.*,Apple
-HOST-WILDCARD,*.init*.push-apple.com.akadns.net,Apple
-HOST-WILDCARD,*.init*.push.apple.com,Apple
-HOST-WILDCARD,*.ipad.*,Apple
-HOST-WILDCARD,*.ipadair.*,Apple
-HOST-WILDCARD,*.ipadmini.*,Apple
-HOST-WILDCARD,*.iphone.*,Apple
-HOST-WILDCARD,*.ipod.*,Apple
-HOST-WILDCARD,*.macbook.*,Apple
-HOST-WILDCARD,*.macbookair.*,Apple
-HOST-WILDCARD,*.macbookpro.*,Apple
+HOST-WILDCARD,*-content.icloud.com.cn,Apple
+HOST-WILDCARD,apple.*,Apple
+HOST-WILDCARD,apple.com.*,Apple
+HOST-WILDCARD,appleworldwidedeveloper.*.net,Apple
+HOST-WILDCARD,imac.*,Apple
+HOST-WILDCARD,init*.push-apple.com.akadns.net,Apple
+HOST-WILDCARD,init*.push.apple.com,Apple
+HOST-WILDCARD,ipad.*,Apple
+HOST-WILDCARD,ipadair.*,Apple
+HOST-WILDCARD,ipadmini.*,Apple
+HOST-WILDCARD,iphone.*,Apple
+HOST-WILDCARD,ipod.*,Apple
+HOST-WILDCARD,macbook.*,Apple
+HOST-WILDCARD,macbookair.*,Apple
+HOST-WILDCARD,macbookpro.*,Apple
 IP-CIDR,17.0.0.0/8,Apple
 IP-CIDR,63.92.224.0/19,Apple
 IP-CIDR,65.199.22.0/23,Apple
@@ -1898,19 +1898,4 @@ HOST-SUFFIX,safebrowsing.apple,Apple
 HOST-SUFFIX,store.apple.com.edgekey.net,Apple
 HOST-SUFFIX,www.apple.com.edgekey.net,Apple
 HOST-SUFFIX,appletvapp.apple,Apple
-HOST-WILDCARD,*-content.icloud.com.cn,Apple
-HOST-WILDCARD,apple.*,Apple
-HOST-WILDCARD,apple.com.*,Apple
-HOST-WILDCARD,appleworldwidedeveloper.*.net,Apple
-HOST-WILDCARD,imac.*,Apple
-HOST-WILDCARD,init*.push-apple.com.akadns.net,Apple
-HOST-WILDCARD,init*.push.apple.com,Apple
-HOST-WILDCARD,ipad.*,Apple
-HOST-WILDCARD,ipadair.*,Apple
-HOST-WILDCARD,ipadmini.*,Apple
-HOST-WILDCARD,iphone.*,Apple
-HOST-WILDCARD,ipod.*,Apple
-HOST-WILDCARD,macbook.*,Apple
-HOST-WILDCARD,macbookair.*,Apple
-HOST-WILDCARD,macbookpro.*,Apple
 HOST-KEYWORD,apple.com.edgekey.net,Apple
