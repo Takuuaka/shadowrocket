@@ -1,9 +1,8 @@
 # NAME: Apple
 # JARVIS self-hosted aggregate (SynlenceRule + blackmatrix7, merged & deduped)
-# UPDATED: 2026-12-02
-# TOTAL: 1896
+# UPDATED: 2026-12-03
+# TOTAL: 1895
 
-HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,Apple
 HOST,notary-submissions-prod.s3-accelerate.amazonaws.com,Apple
 HOST,notary-submissions-prod.s3.us-west-2.amazonaws.com,Apple
 HOST-SUFFIX,100beatscheap.com,Apple

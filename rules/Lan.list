@@ -1,6 +1,6 @@
 # NAME: Lan
 # JARVIS self-hosted aggregate (SynlenceRule + blackmatrix7, merged & deduped)
-# UPDATED: 2026-12-02
+# UPDATED: 2026-12-03
 # TOTAL: 156
 
 DOMAIN,asusrouter.com
@@ -136,6 +136,11 @@ DOMAIN-SUFFIX,tplinkwifi.net
 DOMAIN-SUFFIX,ts.net
 DOMAIN-SUFFIX,zte.home
 URL-REGEX,^https?://[a-z]([a-z0-9-]{0,61}[a-z0-9])?(?::\d+)?(?:/|$)
+DOMAIN-SUFFIX,acl4.ssr
+DOMAIN-SUFFIX,p.to
+DOMAIN-SUFFIX,routerlogin.com
+DOMAIN-SUFFIX,tplogin.cn
+DOMAIN-SUFFIX,wifi.cmcc
 IP-CIDR,0.0.0.0/8,no-resolve
 IP-CIDR,10.0.0.0/8,no-resolve
 IP-CIDR,100.64.0.0/10,no-resolve
@@ -144,8 +149,8 @@ IP-CIDR,169.254.0.0/16,no-resolve
 IP-CIDR,172.16.0.0/12,no-resolve
 IP-CIDR,192.0.0.0/24,no-resolve
 IP-CIDR,192.0.2.0/24,no-resolve
-IP-CIDR,192.88.99.0/24,no-resolve
 IP-CIDR,192.168.0.0/16,no-resolve
+IP-CIDR,192.88.99.0/24,no-resolve
 IP-CIDR,198.18.0.0/15,no-resolve
 IP-CIDR,198.51.100.0/24,no-resolve
 IP-CIDR,203.0.113.0/24,no-resolve
@@ -154,8 +159,3 @@ IP-CIDR,::/127,no-resolve
 IP-CIDR,fc00::/7,no-resolve
 IP-CIDR,fe80::/10,no-resolve
 IP-CIDR,ff00::/8,no-resolve
-DOMAIN-SUFFIX,acl4.ssr
-DOMAIN-SUFFIX,p.to
-DOMAIN-SUFFIX,routerlogin.com
-DOMAIN-SUFFIX,tplogin.cn
-DOMAIN-SUFFIX,wifi.cmcc
