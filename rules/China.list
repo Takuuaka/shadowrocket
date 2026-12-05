@@ -1,7 +1,7 @@
 # NAME: China
 # JARVIS self-hosted aggregate (SynlenceRule + blackmatrix7, merged & deduped)
-# UPDATED: 2026-12-04
-# TOTAL: 110603
+# UPDATED: 2026-12-05
+# TOTAL: 110602
 
 HOST,2mdn-cn.net,China
 HOST,2mdn.net,China
@@ -11591,7 +11591,6 @@ HOST-SUFFIX,analogfoundries.com,China
 HOST-SUFFIX,analyscloud1.com,China
 HOST-SUFFIX,analysysdata.com,China
 HOST-SUFFIX,analytics.strava.com,China
-HOST-SUFFIX,analytics.tiktok.com,China
 HOST-SUFFIX,anan123.vip,China
 HOST-SUFFIX,anan666.com,China
 HOST-SUFFIX,anandoor.com,China
