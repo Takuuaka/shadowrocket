@@ -1,7 +1,7 @@
 # NAME: AI
 # JARVIS self-hosted aggregate (iab0x00 ProxyRules + SynlenceRule AI, merged & deduped)
-# UPDATED: 2026-12-05
-# TOTAL: 300
+# UPDATED: 2026-12-10
+# TOTAL: 302
 
 DOMAIN-SUFFIX,chat.com
 DOMAIN-SUFFIX,chatgpt.com
@@ -276,6 +276,8 @@ DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,poecdn.net
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,qoder.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sider.ai
