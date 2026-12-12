@@ -1,7 +1,7 @@
 # NAME: China
 # JARVIS self-hosted aggregate (SynlenceRule + blackmatrix7, merged & deduped)
-# UPDATED: 2026-12-11
-# TOTAL: 109177
+# UPDATED: 2026-12-12
+# TOTAL: 109126
 
 HOST,2mdn-cn.net,China
 HOST,2mdn.net,China
@@ -2320,7 +2320,6 @@ HOST-SUFFIX,17meiwen.com,China
 HOST-SUFFIX,17mqw.com,China
 HOST-SUFFIX,17ms.com,China
 HOST-SUFFIX,17neo.com,China
-HOST-SUFFIX,17oh.com,China
 HOST-SUFFIX,17ok.com,China
 HOST-SUFFIX,17only.net,China
 HOST-SUFFIX,17p.co,China
@@ -3145,7 +3144,6 @@ HOST-SUFFIX,258sd.com,China
 HOST-SUFFIX,258zw.com,China
 HOST-SUFFIX,25992.com,China
 HOST-SUFFIX,25az.com,China
-HOST-SUFFIX,25dir.com,China
 HOST-SUFFIX,25dx.com,China
 HOST-SUFFIX,25game.com,China
 HOST-SUFFIX,25kf.com,China
@@ -9284,7 +9282,6 @@ HOST-SUFFIX,adipman.net,China
 HOST-SUFFIX,adjdds.com,China
 HOST-SUFFIX,adjucai.com,China
 HOST-SUFFIX,adjwl.com,China
-HOST-SUFFIX,adjyc.com,China
 HOST-SUFFIX,adkjpx.com,China
 HOST-SUFFIX,adkwai.com,China
 HOST-SUFFIX,adl163.com,China
@@ -10332,7 +10329,6 @@ HOST-SUFFIX,aixin-life.com,China
 HOST-SUFFIX,aixin-life.net,China
 HOST-SUFFIX,aixinmusic.com,China
 HOST-SUFFIX,aixinwechat.com,China
-HOST-SUFFIX,aixinwu.org,China
 HOST-SUFFIX,aixiu.net,China
 HOST-SUFFIX,aixiuyingyu.com,China
 HOST-SUFFIX,aixq.cc,China
@@ -12277,7 +12273,6 @@ HOST-SUFFIX,atyun.net,China
 HOST-SUFFIX,atzjg.net,China
 HOST-SUFFIX,atzlinux.com,China
 HOST-SUFFIX,atzuche.com,China
-HOST-SUFFIX,au-daiwa.shop,China
 HOST-SUFFIX,aube-archi.com,China
 HOST-SUFFIX,aubemobile.com,China
 HOST-SUFFIX,aubor-ind.com,China
@@ -12841,7 +12836,6 @@ HOST-SUFFIX,b8yx.com,China
 HOST-SUFFIX,b93a0ccdfcd1d26c.com,China
 HOST-SUFFIX,b9ad.com,China
 HOST-SUFFIX,b9bdc7d62dfb0e5e.com,China
-HOST-SUFFIX,b9noqayb1s.work,China
 HOST-SUFFIX,ba-hospital.com,China
 HOST-SUFFIX,ba1400.com,China
 HOST-SUFFIX,ba20db47708bc51f.com,China
@@ -14735,7 +14729,6 @@ HOST-SUFFIX,bifengxia.com,China
 HOST-SUFFIX,bifiv.com,China
 HOST-SUFFIX,big-bit.com,China
 HOST-SUFFIX,big-shanghai.com,China
-HOST-SUFFIX,bigaaa.net,China
 HOST-SUFFIX,bigaka.com,China
 HOST-SUFFIX,bigan.net,China
 HOST-SUFFIX,bigbaicai.com,China
@@ -15681,6 +15674,7 @@ HOST-SUFFIX,bjxyjy.com,China
 HOST-SUFFIX,bjxzlou.com,China
 HOST-SUFFIX,bjyah.com,China
 HOST-SUFFIX,bjyald.com,China
+HOST-SUFFIX,bjybzjx.com,China
 HOST-SUFFIX,bjyc.online,China
 HOST-SUFFIX,bjycwa.com,China
 HOST-SUFFIX,bjycxh.com,China
@@ -15942,6 +15936,7 @@ HOST-SUFFIX,bluetime.com,China
 HOST-SUFFIX,bluetowngroup.com,China
 HOST-SUFFIX,bluetrum.com,China
 HOST-SUFFIX,bluewhaleremote.com,China
+HOST-SUFFIX,blueyeeeee.xyz,China
 HOST-SUFFIX,bluezz.net,China
 HOST-SUFFIX,blurdev.com,China
 HOST-SUFFIX,blwire.com,China
@@ -17610,7 +17605,6 @@ HOST-SUFFIX,can-gas.com,China
 HOST-SUFFIX,can-lead.com,China
 HOST-SUFFIX,can.tv,China
 HOST-SUFFIX,cana.space,China
-HOST-SUFFIX,canaan-creative.com,China
 HOST-SUFFIX,canaanmt.com,China
 HOST-SUFFIX,canalmuseum.net,China
 HOST-SUFFIX,canasy.com,China
@@ -17930,7 +17924,6 @@ HOST-SUFFIX,cbcuri.com,China
 HOST-SUFFIX,cbd-china.com,China
 HOST-SUFFIX,cbd0512.com,China
 HOST-SUFFIX,cbd263.com,China
-HOST-SUFFIX,cbdcn.com,China
 HOST-SUFFIX,cbdio.com,China
 HOST-SUFFIX,cbdstest.download.prss.microsoft.com,China
 HOST-SUFFIX,cbdz13.com,China
@@ -20932,7 +20925,6 @@ HOST-SUFFIX,chinaus.com,China
 HOST-SUFFIX,chinauwei.com,China
 HOST-SUFFIX,chinava.net,China
 HOST-SUFFIX,chinavalin.com,China
-HOST-SUFFIX,chinavas.com,China
 HOST-SUFFIX,chinavcpe.com,China
 HOST-SUFFIX,chinavfx.net,China
 HOST-SUFFIX,chinavideo.org,China
@@ -21953,7 +21945,6 @@ HOST-SUFFIX,cleveroom.com,China
 HOST-SUFFIX,cleverschool.com,China
 HOST-SUFFIX,clewm.net,China
 HOST-SUFFIX,clfcgc.com,China
-HOST-SUFFIX,clfdked.icu,China
 HOST-SUFFIX,clfile.com,China
 HOST-SUFFIX,clfzsn.com,China
 HOST-SUFFIX,clgcxs.com,China
@@ -23189,7 +23180,6 @@ HOST-SUFFIX,cnsz.org,China
 HOST-SUFFIX,cnszjlt.com,China
 HOST-SUFFIX,cnszxw.com,China
 HOST-SUFFIX,cnszyzz.com,China
-HOST-SUFFIX,cntagore.com,China
 HOST-SUFFIX,cntaiping.com,China
 HOST-SUFFIX,cntally.com,China
 HOST-SUFFIX,cntangka.com,China
@@ -28861,7 +28851,6 @@ HOST-SUFFIX,douya2.com,China
 HOST-SUFFIX,douyabo.com,China
 HOST-SUFFIX,douyadaili.com,China
 HOST-SUFFIX,douyin.com,China
-HOST-SUFFIX,douyin766.com,China
 HOST-SUFFIX,douyinact.com,China
 HOST-SUFFIX,douyinact.net,China
 HOST-SUFFIX,douyincdn.com,China
@@ -32295,7 +32284,6 @@ HOST-SUFFIX,fanin.cc,China
 HOST-SUFFIX,faniuwenda.com,China
 HOST-SUFFIX,fanjianhome.com,China
 HOST-SUFFIX,fanjinyan.com,China
-HOST-SUFFIX,fanjunyang.zone,China
 HOST-SUFFIX,fankebang.com,China
 HOST-SUFFIX,fankhome.com,China
 HOST-SUFFIX,fankuweb.com,China
@@ -34923,7 +34911,6 @@ HOST-SUFFIX,gagahi.com,China
 HOST-SUFFIX,gai.net,China
 HOST-SUFFIX,gaiamount.com,China
 HOST-SUFFIX,gaiaworkforce.com,China
-HOST-SUFFIX,gaibang365.com,China
 HOST-SUFFIX,gaibar.com,China
 HOST-SUFFIX,gaibieshu.net,China
 HOST-SUFFIX,gaicas.com,China
@@ -41044,7 +41031,6 @@ HOST-SUFFIX,haha168.com,China
 HOST-SUFFIX,haha33.com,China
 HOST-SUFFIX,haha360.com,China
 HOST-SUFFIX,haha365.com,China
-HOST-SUFFIX,haha9911.com,China
 HOST-SUFFIX,hahack.com,China
 HOST-SUFFIX,hahaertong.com,China
 HOST-SUFFIX,hahait.com,China
@@ -41383,7 +41369,6 @@ HOST-SUFFIX,handern.com,China
 HOST-SUFFIX,handfree.work,China
 HOST-SUFFIX,handone.com,China
 HOST-SUFFIX,handongkj.com,China
-HOST-SUFFIX,handongruanjian.com,China
 HOST-SUFFIX,handpk.com,China
 HOST-SUFFIX,handsfree.work,China
 HOST-SUFFIX,handu.com,China
@@ -42249,7 +42234,6 @@ HOST-SUFFIX,hbnyfzjt.com,China
 HOST-SUFFIX,hbnz.net,China
 HOST-SUFFIX,hbomick.com,China
 HOST-SUFFIX,hbooker.com,China
-HOST-SUFFIX,hboxs.com,China
 HOST-SUFFIX,hbpangu.net,China
 HOST-SUFFIX,hbpch.com,China
 HOST-SUFFIX,hbpengxi.com,China
@@ -42275,7 +42259,6 @@ HOST-SUFFIX,hbrchinese.org,China
 HOST-SUFFIX,hbrcxcl.com,China
 HOST-SUFFIX,hbrdt.com,China
 HOST-SUFFIX,hbrebond.com,China
-HOST-SUFFIX,hbrfxh.com,China
 HOST-SUFFIX,hbriso.com,China
 HOST-SUFFIX,hbrmhospital.com,China
 HOST-SUFFIX,hbrsks.co,China
@@ -45706,7 +45689,6 @@ HOST-SUFFIX,huajiankang.com,China
 HOST-SUFFIX,huajianmed.com,China
 HOST-SUFFIX,huajiantong.com,China
 HOST-SUFFIX,huajiao.com,China
-HOST-SUFFIX,huajiaow.com,China
 HOST-SUFFIX,huajiaowu.com,China
 HOST-SUFFIX,huajicnc.com,China
 HOST-SUFFIX,huajieai.com,China
@@ -48837,7 +48819,6 @@ HOST-SUFFIX,ijunhai.com,China
 HOST-SUFFIX,ijunxun.com,China
 HOST-SUFFIX,ijuzhong.com,China
 HOST-SUFFIX,ijzhang.com,China
-HOST-SUFFIX,ik123.com,China
 HOST-SUFFIX,ik3cloud.com,China
 HOST-SUFFIX,ikafan.com,China
 HOST-SUFFIX,ikahe.com,China
@@ -49646,7 +49627,6 @@ HOST-SUFFIX,iotxx.com,China
 HOST-SUFFIX,iotyeas.com,China
 HOST-SUFFIX,iotyes.com,China
 HOST-SUFFIX,iouluo.com,China
-HOST-SUFFIX,ioxunyun.com,China
 HOST-SUFFIX,ip-cdn.com,China
 HOST-SUFFIX,ip-guard.net,China
 HOST-SUFFIX,ip-soc.com,China
@@ -49755,7 +49735,6 @@ HOST-SUFFIX,ipple.net,China
 HOST-SUFFIX,ipplus360.com,China
 HOST-SUFFIX,ippsport.com,China
 HOST-SUFFIX,ippzone.com,China
-HOST-SUFFIX,ipr007.com,China
 HOST-SUFFIX,ipr114.net,China
 HOST-SUFFIX,ipr123.com,China
 HOST-SUFFIX,iprabc.com,China
@@ -50775,7 +50754,6 @@ HOST-SUFFIX,jcbjbcak.com,China
 HOST-SUFFIX,jcbmt.com,China
 HOST-SUFFIX,jccchina.com,China
 HOST-SUFFIX,jccinema.com,China
-HOST-SUFFIX,jccjtwl.com,China
 HOST-SUFFIX,jccpay.com,China
 HOST-SUFFIX,jccsoc.com,China
 HOST-SUFFIX,jccug.com,China
@@ -51168,7 +51146,6 @@ HOST-SUFFIX,jf9p.com,China
 HOST-SUFFIX,jfagroup.com,China
 HOST-SUFFIX,jfapp.net,China
 HOST-SUFFIX,jfbcb.com,China
-HOST-SUFFIX,jfbuilding.com,China
 HOST-SUFFIX,jfchinese.com,China
 HOST-SUFFIX,jfcjt.com,China
 HOST-SUFFIX,jfcoo.com,China
@@ -53836,7 +53813,6 @@ HOST-SUFFIX,jsjdrcb.com,China
 HOST-SUFFIX,jsjdzf.com,China
 HOST-SUFFIX,jsjeda.com,China
 HOST-SUFFIX,jsjform.com,China
-HOST-SUFFIX,jsjfz.com,China
 HOST-SUFFIX,jsjgbxg.com,China
 HOST-SUFFIX,jsjgtz.com,China
 HOST-SUFFIX,jsjhtz.com,China
@@ -56286,7 +56262,6 @@ HOST-SUFFIX,kjwugx.com,China
 HOST-SUFFIX,kjycx.com,China
 HOST-SUFFIX,kjyicdn.com,China
 HOST-SUFFIX,kjykcdn.com,China
-HOST-SUFFIX,kjyun123.com,China
 HOST-SUFFIX,kjzhan.com,China
 HOST-SUFFIX,kjzj.com,China
 HOST-SUFFIX,kjzx.net,China
@@ -57512,7 +57487,6 @@ HOST-SUFFIX,lailook.net,China
 HOST-SUFFIX,laimaidi.com,China
 HOST-SUFFIX,lainzy.net,China
 HOST-SUFFIX,laiqi.net,China
-HOST-SUFFIX,laiqm.com,China
 HOST-SUFFIX,laiqukankan.com,China
 HOST-SUFFIX,laird-tek.com,China
 HOST-SUFFIX,laisai.com,China
@@ -57846,7 +57820,6 @@ HOST-SUFFIX,laomaotao.com,China
 HOST-SUFFIX,laomaotao.net,China
 HOST-SUFFIX,laomaotao.org,China
 HOST-SUFFIX,laomaotaopan.com,China
-HOST-SUFFIX,laomatou.com,China
 HOST-SUFFIX,laomo.me,China
 HOST-SUFFIX,laomoe.com,China
 HOST-SUFFIX,laomu.net,China
@@ -59724,7 +59697,6 @@ HOST-SUFFIX,liumx.com,China
 HOST-SUFFIX,liunian.info,China
 HOST-SUFFIX,liunianbanxia.com,China
 HOST-SUFFIX,liunn.com,China
-HOST-SUFFIX,liurq.com,China
 HOST-SUFFIX,liushen.fun,China
 HOST-SUFFIX,liushidong.com,China
 HOST-SUFFIX,liushuishiyin.com,China
@@ -60183,7 +60155,6 @@ HOST-SUFFIX,logobiaozhi.com,China
 HOST-SUFFIX,logodao.com,China
 HOST-SUFFIX,logodashi.com,China
 HOST-SUFFIX,logohhh.com,China
-HOST-SUFFIX,logoly.pro,China
 HOST-SUFFIX,logoqq.com,China
 HOST-SUFFIX,logory.com,China
 HOST-SUFFIX,logosheji.com,China
@@ -62277,7 +62248,6 @@ HOST-SUFFIX,mashangmai.com,China
 HOST-SUFFIX,mashangshijie.com,China
 HOST-SUFFIX,mashangxue123.com,China
 HOST-SUFFIX,mashiro.me,China
-HOST-SUFFIX,mashrabiya-screen.com,China
 HOST-SUFFIX,masikkk.com,China
 HOST-SUFFIX,masjfc.com,China
 HOST-SUFFIX,masjinquan.com,China
@@ -63464,7 +63434,6 @@ HOST-SUFFIX,microdiag.com,China
 HOST-SUFFIX,microdiode.com,China
 HOST-SUFFIX,microdreams.com,China
 HOST-SUFFIX,microfotos.com,China
-HOST-SUFFIX,microfountain.com,China
 HOST-SUFFIX,micronetpay.com,China
 HOST-SUFFIX,microrui.net,China
 HOST-SUFFIX,microsate.com,China
@@ -63693,7 +63662,6 @@ HOST-SUFFIX,minegoods.com,China
 HOST-SUFFIX,mineharmony.cc,China
 HOST-SUFFIX,minei.com,China
 HOST-SUFFIX,minekuai.com,China
-HOST-SUFFIX,mineplugin.org,China
 HOST-SUFFIX,minerhome.com,China
 HOST-SUFFIX,mineru.net,China
 HOST-SUFFIX,minesage.com,China
@@ -66105,7 +66073,6 @@ HOST-SUFFIX,ncwckj.com,China
 HOST-SUFFIX,ncwsxh.org,China
 HOST-SUFFIX,ncwsxx.com,China
 HOST-SUFFIX,ncxhrc.com,China
-HOST-SUFFIX,ncxinshou.com,China
 HOST-SUFFIX,ncxuw.com,China
 HOST-SUFFIX,ncyscb.com,China
 HOST-SUFFIX,ncyunqi.com,China
@@ -67401,7 +67368,6 @@ HOST-SUFFIX,nmlpa.com,China
 HOST-SUFFIX,nmpfkj.com,China
 HOST-SUFFIX,nmrdata.com,China
 HOST-SUFFIX,nmslwsnd.com,China
-HOST-SUFFIX,nmt2.com,China
 HOST-SUFFIX,nmufh.com,China
 HOST-SUFFIX,nmvps.com,China
 HOST-SUFFIX,nmwbk.com,China
@@ -69609,7 +69575,6 @@ HOST-SUFFIX,pamss.net,China
 HOST-SUFFIX,pan-good.com,China
 HOST-SUFFIX,pan-ics.com,China
 HOST-SUFFIX,pan-key.com,China
-HOST-SUFFIX,pan131.com,China
 HOST-SUFFIX,pan8.net,China
 HOST-SUFFIX,panabit.com,China
 HOST-SUFFIX,panaihua.com,China
@@ -74681,7 +74646,6 @@ HOST-SUFFIX,recolighting.com,China
 HOST-SUFFIX,reconova.com,China
 HOST-SUFFIX,recordpharm.com,China
 HOST-SUFFIX,recovery-soft.com,China
-HOST-SUFFIX,recovery-transfer.com,China
 HOST-SUFFIX,recoye.com,China
 HOST-SUFFIX,recuvachina.com,China
 HOST-SUFFIX,recycle366.com,China
@@ -79246,7 +79210,6 @@ HOST-SUFFIX,shjy8888.com,China
 HOST-SUFFIX,shjyou.com,China
 HOST-SUFFIX,shjyyx.com,China
 HOST-SUFFIX,shjzfs.com,China
-HOST-SUFFIX,shjzfutures.com,China
 HOST-SUFFIX,shjzzjf.net,China
 HOST-SUFFIX,shkaihang.com,China
 HOST-SUFFIX,shkamoer.com,China
@@ -80557,7 +80520,6 @@ HOST-SUFFIX,siomxity.com,China
 HOST-SUFFIX,siomxity.net,China
 HOST-SUFFIX,sipai.com,China
 HOST-SUFFIX,sipaphoto.com,China
-HOST-SUFFIX,sipatsaw.com,China
 HOST-SUFFIX,sipcdc.com,China
 HOST-SUFFIX,sipco.com,China
 HOST-SUFFIX,sipedu.net,China
@@ -82935,7 +82897,6 @@ HOST-SUFFIX,suolong.com,China
 HOST-SUFFIX,suoluomei.com,China
 HOST-SUFFIX,suorang.com,China
 HOST-SUFFIX,suosihulian.com,China
-HOST-SUFFIX,suotn.com,China
 HOST-SUFFIX,suoxin5.com,China
 HOST-SUFFIX,suoyiren.com,China
 HOST-SUFFIX,supafa.com,China
@@ -83227,7 +83188,6 @@ HOST-SUFFIX,swordart.online,China
 HOST-SUFFIX,swordofmorning.com,China
 HOST-SUFFIX,swords.center,China
 HOST-SUFFIX,swordtt.com,China
-HOST-SUFFIX,swpubar.com,China
 HOST-SUFFIX,swq242xc54.com,China
 HOST-SUFFIX,swrjzxw.com,China
 HOST-SUFFIX,swsbw.com,China
@@ -84334,7 +84294,6 @@ HOST-SUFFIX,szstar.com,China
 HOST-SUFFIX,szstariver.com,China
 HOST-SUFFIX,szstartec.com,China
 HOST-SUFFIX,szsti.org,China
-HOST-SUFFIX,szstndzsw.com,China
 HOST-SUFFIX,szstyle.cc,China
 HOST-SUFFIX,szsuanli.com,China
 HOST-SUFFIX,szsunwin.com,China
@@ -84356,6 +84315,7 @@ HOST-SUFFIX,sztaijier.com,China
 HOST-SUFFIX,sztalent.org,China
 HOST-SUFFIX,sztanzo.com,China
 HOST-SUFFIX,sztara.com,China
+HOST-SUFFIX,sztbkj.com,China
 HOST-SUFFIX,sztc.com,China
 HOST-SUFFIX,sztd123.com,China
 HOST-SUFFIX,szte.com,China
@@ -87236,7 +87196,6 @@ HOST-SUFFIX,tofine.com,China
 HOST-SUFFIX,togocareer.com,China
 HOST-SUFFIX,togogo.net,China
 HOST-SUFFIX,togoo.com,China
-HOST-SUFFIX,tohfox.com,China
 HOST-SUFFIX,tohosting.com,China
 HOST-SUFFIX,tohosting.net,China
 HOST-SUFFIX,tohours.com,China
@@ -89648,7 +89607,6 @@ HOST-SUFFIX,upx8.com,China
 HOST-SUFFIX,upxuan.com,China
 HOST-SUFFIX,upyun.com,China
 HOST-SUFFIX,upzxt.com,China
-HOST-SUFFIX,upzxt.net,China
 HOST-SUFFIX,uq-express.com,China
 HOST-SUFFIX,uqbike.com,China
 HOST-SUFFIX,uqche.com,China
@@ -89991,7 +89949,6 @@ HOST-SUFFIX,v6ok.com,China
 HOST-SUFFIX,v78q.com,China
 HOST-SUFFIX,v84tz11w7.com,China
 HOST-SUFFIX,v8gb.com,China
-HOST-SUFFIX,v977.com,China
 HOST-SUFFIX,v9b5n91.com,China
 HOST-SUFFIX,va-etong.com,China
 HOST-SUFFIX,vaakwe.com,China
@@ -91863,7 +91820,6 @@ HOST-SUFFIX,wdfok.com,China
 HOST-SUFFIX,wdfxw.net,China
 HOST-SUFFIX,wdgf.com,China
 HOST-SUFFIX,wdghy.com,China
-HOST-SUFFIX,wdiyi.com,China
 HOST-SUFFIX,wdj21.com,China
 HOST-SUFFIX,wdjimg.com,China
 HOST-SUFFIX,wdjiyili.com,China
@@ -93133,7 +93089,6 @@ HOST-SUFFIX,whpma.org,China
 HOST-SUFFIX,whptc.org,China
 HOST-SUFFIX,whpx.net,China
 HOST-SUFFIX,whqcbj.com,China
-HOST-SUFFIX,whqcpx.com,China
 HOST-SUFFIX,whqcst.com,China
 HOST-SUFFIX,whqianxing.com,China
 HOST-SUFFIX,whqjjt.com,China
@@ -94104,7 +94059,6 @@ HOST-SUFFIX,wordsunny.com,China
 HOST-SUFFIX,workbuddy.ai,China
 HOST-SUFFIX,workbuddy.host,China
 HOST-SUFFIX,workbuddy.link,China
-HOST-SUFFIX,workchat.com,China
 HOST-SUFFIX,workec.com,China
 HOST-SUFFIX,workehr.com,China
 HOST-SUFFIX,workerman.net,China
@@ -99376,7 +99330,6 @@ HOST-SUFFIX,xzgqm.com,China
 HOST-SUFFIX,xzgtjt.com,China
 HOST-SUFFIX,xzgxwq.com,China
 HOST-SUFFIX,xzhclub.com,China
-HOST-SUFFIX,xzhh966888.com,China
 HOST-SUFFIX,xzhhbfesco.com,China
 HOST-SUFFIX,xzhichang.com,China
 HOST-SUFFIX,xzhizao.com,China
@@ -101144,7 +101097,6 @@ HOST-SUFFIX,yingyushijie.com,China
 HOST-SUFFIX,yingyuxiaoshuo.com,China
 HOST-SUFFIX,yingzhantong.com,China
 HOST-SUFFIX,yingzhongshare.com,China
-HOST-SUFFIX,yingzicms.com,China
 HOST-SUFFIX,yingzt.com,China
 HOST-SUFFIX,yinhai.com,China
 HOST-SUFFIX,yinhang123.net,China
@@ -102937,7 +102889,6 @@ HOST-SUFFIX,ytzq.com,China
 HOST-SUFFIX,yu-electronics.net,China
 HOST-SUFFIX,yu163.com,China
 HOST-SUFFIX,yu4l.com,China
-HOST-SUFFIX,yu7l.com,China
 HOST-SUFFIX,yu7s.com,China
 HOST-SUFFIX,yuaigongwu.com,China
 HOST-SUFFIX,yuaiweiwu.com,China
@@ -103173,7 +103124,6 @@ HOST-SUFFIX,yuetj.com,China
 HOST-SUFFIX,yuetu.tech,China
 HOST-SUFFIX,yuetuvip.com,China
 HOST-SUFFIX,yuetuvip.net,China
-HOST-SUFFIX,yuewanggd.com,China
 HOST-SUFFIX,yuewei007.com,China
 HOST-SUFFIX,yueweimusic.com,China
 HOST-SUFFIX,yuewen.com,China
@@ -105639,7 +105589,6 @@ HOST-SUFFIX,zhengwei007.com,China
 HOST-SUFFIX,zhengwutong.com,China
 HOST-SUFFIX,zhengxiaoling.com,China
 HOST-SUFFIX,zhengxinbao.com,China
-HOST-SUFFIX,zhengxing021.com,China
 HOST-SUFFIX,zhengxingzhijia.com,China
 HOST-SUFFIX,zhengyang-tek.com,China
 HOST-SUFFIX,zhengyaokeji.net,China
