@@ -1,7 +1,7 @@
 # NAME: AI
 # JARVIS self-hosted aggregate (iab0x00 ProxyRules + SynlenceRule AI, merged & deduped)
-# UPDATED: 2026-12-15
-# TOTAL: 311
+# UPDATED: 2026-12-16
+# TOTAL: 312
 
 DOMAIN-SUFFIX,chat.com
 DOMAIN-SUFFIX,chatgpt.com
@@ -300,6 +300,7 @@ DOMAIN-SUFFIX,trae.ai
 DOMAIN-SUFFIX,tripo3d.ai
 DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-SUFFIX,typesafe.ai
+DOMAIN-SUFFIX,undetectable.ai
 DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,windsurf.com
