@@ -4,9 +4,9 @@
 
 #!homepage=https://github.com/Takuuaka/shadowrocket
 
-#!version=20261220103138
+#!version=20261221060049
 
-#!updated=2026/12/20 10:31:38 UTC
+#!updated=2026/12/21 06:00:49 UTC
 
 [Rule]
 
@@ -21,6 +21,7 @@ DOMAIN-SUFFIX,getui.com,DIRECT
 DOMAIN-SUFFIX,getui.net,DIRECT
 DOMAIN-SUFFIX,gepush.com,DIRECT
 DOMAIN-SUFFIX,gleam.io,DIRECT
+DOMAIN-SUFFIX,iproyal.com,DIRECT
 
 # Block list (remote rule set, auto-updates when rebuilt):
 RULE-SET,https://raw.githubusercontent.com/Takuuaka/shadowrocket/main/JARVIS-AdBlock.list,REJECT
