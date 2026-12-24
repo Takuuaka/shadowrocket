@@ -1,7 +1,7 @@
 # NAME: TikTok
 # JARVIS self-hosted aggregate (SynlenceRule + blackmatrix7, merged & deduped)
 # UPDATED: 2026-12-24
-# TOTAL: 64
+# TOTAL: 63
 
 DOMAIN,lf16-effectcdn.byteeffecttos-g.com
 DOMAIN,lf16-pkgcdn.pitaya-clientai.com
@@ -66,4 +66,3 @@ DOMAIN-KEYWORD,-tiktokcdn-com
 DOMAIN-KEYWORD,tiktok
 DOMAIN-KEYWORD,tiktokcdn
 USER-AGENT,TikTok*
-DOMAIN-KEYWORD,musical.ly
