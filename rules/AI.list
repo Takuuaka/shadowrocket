@@ -1,6 +1,6 @@
 # NAME: AI
 # JARVIS self-hosted aggregate (iab0x00 ProxyRules + SynlenceRule AI, merged & deduped)
-# UPDATED: 2026-12-25
+# UPDATED: 2026-12-26
 # TOTAL: 327
 
 DOMAIN-SUFFIX,chat.com
