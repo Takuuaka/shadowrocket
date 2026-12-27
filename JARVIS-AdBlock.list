@@ -2,9 +2,9 @@
 # Title: J.A.R.V.I.S. AdBlock
 # Description: Lee's own Shadowrocket ad-block rule set. Sources: AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、EasyList、EasyList China、jiekouAD、AWAvenue Ads Rule、OISD Basic、hagezi DNS-Blocklists PRO mini、StevenBlack hosts、Pollock hosts、EasyPrivacy、neodevhost.
 # Homepage: https://github.com/Takuuaka/shadowrocket
-# Version: 20261227122201
-# Last modified: 2026/12/27 12:22:01 UTC
-# Blocked domains: 329,169
+# Version: 20261227125117
+# Last modified: 2026/12/27 12:51:17 UTC
+# Blocked domains: 329,178
 #
 
 [Rule]
@@ -10388,6 +10388,7 @@ DOMAIN-SUFFIX,abreastebook.com,REJECT
 DOMAIN-SUFFIX,abreedhokan.com,REJECT
 DOMAIN-SUFFIX,abreidcokes.cfd,REJECT
 DOMAIN-SUFFIX,abretacidify.cfd,REJECT
+DOMAIN-SUFFIX,abricoreflown.com,REJECT
 DOMAIN-SUFFIX,abridgealgedo.com,REJECT
 DOMAIN-SUFFIX,abrightideacompany.com,REJECT
 DOMAIN-SUFFIX,abrisquaer.casa,REJECT
@@ -48101,6 +48102,7 @@ DOMAIN-SUFFIX,bodi9.georgiaspacompany.com,REJECT
 DOMAIN-SUFFIX,bodilysubtractoversight.com,REJECT
 DOMAIN-SUFFIX,bodis.com,REJECT
 DOMAIN-SUFFIX,bodnerautoservice.com,REJECT
+DOMAIN-SUFFIX,bodockquacked.com,REJECT
 DOMAIN-SUFFIX,bodog.eu,REJECT
 DOMAIN-SUFFIX,bodog.hu,REJECT
 DOMAIN-SUFFIX,bodow44.lat,REJECT
@@ -82333,6 +82335,7 @@ DOMAIN-SUFFIX,dhdkptepdezia.space,REJECT
 DOMAIN-SUFFIX,dhdservices.com.au,REJECT
 DOMAIN-SUFFIX,dheblxw.com,REJECT
 DOMAIN-SUFFIX,dhenr54m.com,REJECT
+DOMAIN-SUFFIX,dheristarw.com,REJECT
 DOMAIN-SUFFIX,dhexdnikblnsk.website,REJECT
 DOMAIN-SUFFIX,dheyitpmyheck.space,REJECT
 DOMAIN-SUFFIX,dhfbm.auratenewyork.com,REJECT
@@ -88242,6 +88245,7 @@ DOMAIN-SUFFIX,dweb.link,REJECT
 DOMAIN-SUFFIX,dwebwj8qthne8.cloudfront.net,REJECT
 DOMAIN-SUFFIX,dwellartex.com,REJECT
 DOMAIN-SUFFIX,dwelllestcatch.com,REJECT
+DOMAIN-SUFFIX,dwellmesser.com,REJECT
 DOMAIN-SUFFIX,dwellstitchdaily.com,REJECT
 DOMAIN-SUFFIX,dwellvector.com,REJECT
 DOMAIN-SUFFIX,dwene4pgj0r33.cloudfront.net,REJECT
@@ -146937,6 +146941,7 @@ DOMAIN-SUFFIX,ldocal.sonchek.com,REJECT
 DOMAIN-SUFFIX,ldodcckzbfgop.site,REJECT
 DOMAIN-SUFFIX,ldoe-analytics.kefirgames.ru,REJECT
 DOMAIN-SUFFIX,ldofvnruxhixg.site,REJECT
+DOMAIN-SUFFIX,ldokaptlnnweq.online,REJECT
 DOMAIN-SUFFIX,ldorlv.seiban.co.jp,REJECT
 DOMAIN-SUFFIX,ldosmmmrqaqdxu.com,REJECT
 DOMAIN-SUFFIX,ldoteqdotecomtealiciamite.web.app,REJECT
@@ -191599,6 +191604,7 @@ DOMAIN-SUFFIX,obhxvb.tmktools.ru,REJECT
 DOMAIN-SUFFIX,obidzo.gertsakiln.shop,REJECT
 DOMAIN-SUFFIX,obigcmtcsmfgu.online,REJECT
 DOMAIN-SUFFIX,obigre.ru,REJECT
+DOMAIN-SUFFIX,obiismsimaret.com,REJECT
 DOMAIN-SUFFIX,obikcee74ckqh5gre5tjnfbmp.cfd,REJECT
 DOMAIN-SUFFIX,obilic.pravareklama.com,REJECT
 DOMAIN-SUFFIX,obitsunsonsy.com,REJECT
@@ -240283,6 +240289,7 @@ DOMAIN-SUFFIX,sheep.peterfowler.com,REJECT
 DOMAIN-SUFFIX,sheep.pixair-survey.com,REJECT
 DOMAIN-SUFFIX,sheep.tomfyfe.com,REJECT
 DOMAIN-SUFFIX,sheep.vaxstandby.com,REJECT
+DOMAIN-SUFFIX,sheepfinical.com,REJECT
 DOMAIN-SUFFIX,sheepheath.me,REJECT
 DOMAIN-SUFFIX,sheepkillers.com,REJECT
 DOMAIN-SUFFIX,sheeple.news,REJECT
@@ -248670,6 +248677,7 @@ DOMAIN-SUFFIX,snigel.com,REJECT
 DOMAIN-SUFFIX,snigelweb.com,REJECT
 DOMAIN-SUFFIX,snigsskopets.cfd,REJECT
 DOMAIN-SUFFIX,sniiwbgyrsnbd.site,REJECT
+DOMAIN-SUFFIX,snilmbgcsukmq.online,REJECT
 DOMAIN-SUFFIX,snip.answers.com,REJECT
 DOMAIN-SUFFIX,snipe.mfaber.at,REJECT
 DOMAIN-SUFFIX,snipe.mizzuu.co,REJECT
@@ -310084,6 +310092,7 @@ DOMAIN-SUFFIX,vqxlbd.billyreid.com,REJECT
 DOMAIN-SUFFIX,vqxppnlrcbxlh.site,REJECT
 DOMAIN-SUFFIX,vqydtwutfyafq.space,REJECT
 DOMAIN-SUFFIX,vqyvocot.com,REJECT
+DOMAIN-SUFFIX,vqyvpkizbjdiy.site,REJECT
 DOMAIN-SUFFIX,vqyxituzcibhx.online,REJECT
 DOMAIN-SUFFIX,vqzoqqnjolnbl.site,REJECT
 DOMAIN-SUFFIX,vqzxxb.rebodykorea.com,REJECT
