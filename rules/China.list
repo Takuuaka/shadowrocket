@@ -1,7 +1,7 @@
 # NAME: China
 # JARVIS self-hosted aggregate (SynlenceRule + blackmatrix7, merged & deduped)
-# UPDATED: 2026-12-28
-# TOTAL: 108539
+# UPDATED: 2026-12-29
+# TOTAL: 108550
 
 HOST,api.blipsandchitz.me,China
 HOST,end-api.shallow.ink,China
@@ -10538,6 +10538,10 @@ HOST-SUFFIX,allptt.com,China
 HOST-SUFFIX,allrace.com,China
 HOST-SUFFIX,allred.vip,China
 HOST-SUFFIX,allsafeip.com,China
+HOST-SUFFIX,allsaints.group,China
+HOST-SUFFIX,allsaints.site,China
+HOST-SUFFIX,allsaints.tv,China
+HOST-SUFFIX,allsaintsm.com,China
 HOST-SUFFIX,allsaintsmusic.com,China
 HOST-SUFFIX,allschool.com,China
 HOST-SUFFIX,allschoolcdn.com,China
@@ -11783,6 +11787,9 @@ HOST-SUFFIX,aso100.com,China
 HOST-SUFFIX,aso114.com,China
 HOST-SUFFIX,aso120.com,China
 HOST-SUFFIX,asoasm.com,China
+HOST-SUFFIX,asofme.com,China
+HOST-SUFFIX,asofone.com,China
+HOST-SUFFIX,asofone.xyz,China
 HOST-SUFFIX,asosde.com,China
 HOST-SUFFIX,asosoaiid.com,China
 HOST-SUFFIX,asp168.com,China
@@ -28363,6 +28370,7 @@ HOST-SUFFIX,doubaninfo.com,China
 HOST-SUFFIX,doubanio.com,China
 HOST-SUFFIX,doubao-dev.com,China
 HOST-SUFFIX,doubao.com,China
+HOST-SUFFIX,doubao.link,China
 HOST-SUFFIX,doubaoapps.com,China
 HOST-SUFFIX,doubaocdn.com,China
 HOST-SUFFIX,doubaozhidao.com,China
@@ -55162,6 +55170,7 @@ HOST-SUFFIX,kdcloud.com,China
 HOST-SUFFIX,kdclub.net,China
 HOST-SUFFIX,kdcnu.com,China
 HOST-SUFFIX,kdf.ink,China
+HOST-SUFFIX,kdgalaxy.com,China
 HOST-SUFFIX,kdgcsoft.com,China
 HOST-SUFFIX,kdhaf.com,China
 HOST-SUFFIX,kdhj-edu.net,China
@@ -71711,6 +71720,7 @@ HOST-SUFFIX,qianwa.com,China
 HOST-SUFFIX,qianwanku.com,China
 HOST-SUFFIX,qianwen.com,China
 HOST-SUFFIX,qianwenai.com,China
+HOST-SUFFIX,qianwenaiapi.com,China
 HOST-SUFFIX,qianxiangbank.com,China
 HOST-SUFFIX,qianxibj.net,China
 HOST-SUFFIX,qianximiye.com,China
@@ -85111,6 +85121,7 @@ HOST-SUFFIX,tencentcloudga030.net,China
 HOST-SUFFIX,tencentcloudipv6.com,China
 HOST-SUFFIX,tencentcloudlab.com,China
 HOST-SUFFIX,tencentcloudlive.com,China
+HOST-SUFFIX,tencentcloudmaas.com,China
 HOST-SUFFIX,tencentcloudmarket.com,China
 HOST-SUFFIX,tencentcloudmq.com,China
 HOST-SUFFIX,tencentcloudns.com,China

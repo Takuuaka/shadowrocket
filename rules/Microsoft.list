@@ -1,7 +1,7 @@
 # NAME: Microsoft
 # JARVIS self-hosted aggregate (SynlenceRule + blackmatrix7, merged & deduped)
-# UPDATED: 2026-12-28
-# TOTAL: 770
+# UPDATED: 2026-12-29
+# TOTAL: 771
 
 DOMAIN,aurora-customization-usw2.lithium.com
 DOMAIN,github-api.arkoselabs.com
@@ -768,6 +768,7 @@ DOMAIN-SUFFIX,yammerusercontent.com
 DOMAIN-KEYWORD,1drv
 DOMAIN-KEYWORD,onedrive
 DOMAIN-KEYWORD,skydrive
+URL-REGEX,^https?://productionresultssa\d+\.blob\.core\.windows\.net(?::\d+)?(?:/|$)
 DOMAIN-WILDCARD,onedrive.*
 USER-AGENT,Microsoft*
 USER-AGENT,OneDrive*

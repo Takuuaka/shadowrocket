@@ -1,8 +1,9 @@
 # NAME: Twitter
 # JARVIS self-hosted aggregate (SynlenceRule + blackmatrix7, merged & deduped)
-# UPDATED: 2026-12-28
-# TOTAL: 37
+# UPDATED: 2026-12-29
+# TOTAL: 38
 
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,cms-twdigitalassets.com
 DOMAIN-SUFFIX,grok.com
