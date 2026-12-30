@@ -1,7 +1,7 @@
 # NAME: Direct (slim)
 # JARVIS self-hosted slim aggregate (v2fly domain-list-community + geoip; SR-style 3-bucket build)
 # UPDATED: 2026-12-30
-# TOTAL: 7124
+# TOTAL: 7122
 
 DOMAIN,2mdn-cn.net
 DOMAIN,2mdn.net
@@ -184,8 +184,6 @@ DOMAIN,experiments.apple.com
 DOMAIN,f.c2r.ts.cdn.office.net
 DOMAIN,fides-pol.apple.com
 DOMAIN,firebase-settings.crashlytics.com
-DOMAIN,fontfiles.googleapis.com
-DOMAIN,fonts.googleapis.com
 DOMAIN,fpinit.itunes.apple.com
 DOMAIN,g0.gstatic.com
 DOMAIN,g1.gstatic.com
