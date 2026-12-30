@@ -1,7 +1,7 @@
 # NAME: Direct (slim)
 # JARVIS self-hosted slim aggregate (v2fly domain-list-community + geoip; SR-style 3-bucket build)
 # UPDATED: 2026-12-30
-# TOTAL: 7125
+# TOTAL: 7124
 
 DOMAIN,2mdn-cn.net
 DOMAIN,2mdn.net
@@ -523,7 +523,6 @@ DOMAIN,www-googletagmanager.l.google.com
 DOMAIN,www.apple.com
 DOMAIN,www.apple.com.edgekey.net.globalredir.akadns.net
 DOMAIN,www.destinationurl.com
-DOMAIN,www.gstatic.com
 DOMAIN,www.pxcc.com
 DOMAIN,www.recaptcha-cn.net
 DOMAIN,www.recaptcha.net
