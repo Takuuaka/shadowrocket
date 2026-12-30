@@ -1,7 +1,7 @@
 # NAME: Google
 # JARVIS self-hosted aggregate (SynlenceRule + blackmatrix7, merged & deduped)
-# UPDATED: 2026-12-29
-# TOTAL: 936
+# UPDATED: 2026-12-30
+# TOTAL: 937
 
 DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
 DOMAIN-SUFFIX,0emm.com
@@ -276,6 +276,7 @@ DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,google-syndication.com
 DOMAIN-SUFFIX,google.ad
 DOMAIN-SUFFIX,google.ae
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,google.al
 DOMAIN-SUFFIX,google.am
 DOMAIN-SUFFIX,google.as

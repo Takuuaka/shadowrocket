@@ -1,7 +1,7 @@
 # NAME: Baidu
 # JARVIS self-hosted aggregate (SynlenceRule + blackmatrix7, merged & deduped)
-# UPDATED: 2026-12-29
-# TOTAL: 291
+# UPDATED: 2026-12-30
+# TOTAL: 294
 
 DOMAIN-SUFFIX,17swan.com
 DOMAIN-SUFFIX,37swan.com
@@ -10,6 +10,7 @@ DOMAIN-SUFFIX,911dns.cn
 DOMAIN-SUFFIX,911dns.com.cn
 DOMAIN-SUFFIX,91q.com
 DOMAIN-SUFFIX,aicdn.work
+DOMAIN-SUFFIX,aipage.cn
 DOMAIN-SUFFIX,aipage.com
 DOMAIN-SUFFIX,aiqicha.cn
 DOMAIN-SUFFIX,aiqicha.com
@@ -60,6 +61,7 @@ DOMAIN-SUFFIX,baiduwebgame.com
 DOMAIN-SUFFIX,baiduxiaodai.cn
 DOMAIN-SUFFIX,baiduxiaodai.com
 DOMAIN-SUFFIX,baiduyangguang.org
+DOMAIN-SUFFIX,baiduyijian.com
 DOMAIN-SUFFIX,baiduyuncdn.cn
 DOMAIN-SUFFIX,baiduyuncdn.com
 DOMAIN-SUFFIX,baiduyuncdn.net
@@ -121,6 +123,7 @@ DOMAIN-SUFFIX,clouda.com
 DOMAIN-SUFFIX,cloudajs.org
 DOMAIN-SUFFIX,combofin.com
 DOMAIN-SUFFIX,content4ads.com
+DOMAIN-SUFFIX,cysuo.com
 DOMAIN-SUFFIX,daoru.in
 DOMAIN-SUFFIX,data-schema.org.cn
 DOMAIN-SUFFIX,dlnel.com

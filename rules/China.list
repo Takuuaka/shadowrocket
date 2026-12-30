@@ -1,7 +1,7 @@
 # NAME: China
 # JARVIS self-hosted aggregate (SynlenceRule + blackmatrix7, merged & deduped)
-# UPDATED: 2026-12-29
-# TOTAL: 108550
+# UPDATED: 2026-12-30
+# TOTAL: 108554
 
 HOST,api.blipsandchitz.me,China
 HOST,end-api.shallow.ink,China
@@ -12660,6 +12660,7 @@ HOST-SUFFIX,baiduwebgame.com,China
 HOST-SUFFIX,baiduxiaodai.com,China
 HOST-SUFFIX,baiduxiaoshuo.com,China
 HOST-SUFFIX,baiduyangguang.org,China
+HOST-SUFFIX,baiduyijian.com,China
 HOST-SUFFIX,baiduyun.com,China
 HOST-SUFFIX,baiduyun.wiki,China
 HOST-SUFFIX,baiduyuncdn.com,China
@@ -18033,6 +18034,7 @@ HOST-SUFFIX,cddq120.com,China
 HOST-SUFFIX,cddscj.com,China
 HOST-SUFFIX,cddsgk.com,China
 HOST-SUFFIX,cddwlkj.com,China
+HOST-SUFFIX,cddyjy.com,China
 HOST-SUFFIX,cdeaa.com,China
 HOST-SUFFIX,cdedu.com,China
 HOST-SUFFIX,cdeledu.com,China
@@ -18767,6 +18769,7 @@ HOST-SUFFIX,cgreentown.com,China
 HOST-SUFFIX,cgris.net,China
 HOST-SUFFIX,cgrpark.com,China
 HOST-SUFFIX,cgrzzl.com,China
+HOST-SUFFIX,cgsan.com,China
 HOST-SUFFIX,cgsec.com,China
 HOST-SUFFIX,cgsfusion.com,China
 HOST-SUFFIX,cgsoft.net,China
@@ -25209,6 +25212,7 @@ HOST-SUFFIX,cyrx.com,China
 HOST-SUFFIX,cys.world,China
 HOST-SUFFIX,cysq.com,China
 HOST-SUFFIX,cystool.com,China
+HOST-SUFFIX,cysuo.com,China
 HOST-SUFFIX,cyswkj.com,China
 HOST-SUFFIX,cyswxa.com,China
 HOST-SUFFIX,cysy-cn.com,China
@@ -59928,6 +59932,7 @@ HOST-SUFFIX,loushi.com,China
 HOST-SUFFIX,lousj.com,China
 HOST-SUFFIX,lousw.com,China
 HOST-SUFFIX,louyue.com,China
+HOST-SUFFIX,lovart.ai,China
 HOST-SUFFIX,lovcuty.com,China
 HOST-SUFFIX,love-freedom.com,China
 HOST-SUFFIX,love-math-edu.com,China
@@ -62555,6 +62560,7 @@ HOST-SUFFIX,mengsang.com,China
 HOST-SUFFIX,mengso.com,China
 HOST-SUFFIX,mengte.online,China
 HOST-SUFFIX,mengtian.com,China
+HOST-SUFFIX,mengtuoshi.wang,China
 HOST-SUFFIX,mengxiang.com,China
 HOST-SUFFIX,mengxiangeka.com,China
 HOST-SUFFIX,mengxintianxia.com,China
@@ -72640,6 +72646,7 @@ HOST-SUFFIX,qq.do,China
 HOST-SUFFIX,qq.md,China
 HOST-SUFFIX,qq.net,China
 HOST-SUFFIX,qq.travel,China
+HOST-SUFFIX,qq.wang,China
 HOST-SUFFIX,qq.zone,China
 HOST-SUFFIX,qq11999.com,China
 HOST-SUFFIX,qq123.xin,China
@@ -88102,6 +88109,7 @@ HOST-SUFFIX,txgirl1.com,China
 HOST-SUFFIX,txgirl2.com,China
 HOST-SUFFIX,txhttpdns.net,China
 HOST-SUFFIX,txhy1699.com,China
+HOST-SUFFIX,txidc.wang,China
 HOST-SUFFIX,txie.club,China
 HOST-SUFFIX,txitech.com,China
 HOST-SUFFIX,txjhqh.com,China
@@ -90789,7 +90797,6 @@ HOST-SUFFIX,wanfucc.com,China
 HOST-SUFFIX,wanfudaluye.com,China
 HOST-SUFFIX,wanfukang.cc,China
 HOST-SUFFIX,wanfuqianqiu.com,China
-HOST-SUFFIX,wang,China
 HOST-SUFFIX,wang-li.com,China
 HOST-SUFFIX,wang-nan.com,China
 HOST-SUFFIX,wang-russell.cc,China
@@ -108527,16 +108534,13 @@ HOST-SUFFIX,jiasu.bohe.com,China
 HOST-SUFFIX,la-north-2.myhuaweicloud.com,China
 HOST-SUFFIX,la-south-2.myhuaweicloud.com,China
 HOST-SUFFIX,lf-rc1.yhgfb-cn-static.com,China
-HOST-SUFFIX,mengtuoshi.wang,China
 HOST-SUFFIX,mirrors.yun-idc.com,China
 HOST-SUFFIX,ms,China
 HOST-SUFFIX,na-mexico-1.myhuaweicloud.com,China
-HOST-SUFFIX,qq.wang,China
 HOST-SUFFIX,qq.xn--fiqs8s,China
 HOST-SUFFIX,ru-northwest-2.myhuaweicloud.com,China
 HOST-SUFFIX,sa-brazil-1.myhuaweicloud.com,China
 HOST-SUFFIX,tongji.linezing.com,China
-HOST-SUFFIX,txidc.wang,China
 HOST-SUFFIX,uat1.bfsspadserver.8le8le.com,China
 HOST-SUFFIX,werewolf.53site.com,China
 HOST-SUFFIX,xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s,China

@@ -1,7 +1,7 @@
 # NAME: AI
 # JARVIS self-hosted aggregate (iab0x00 ProxyRules + SynlenceRule AI, merged & deduped)
-# UPDATED: 2026-12-29
-# TOTAL: 329
+# UPDATED: 2026-12-30
+# TOTAL: 330
 
 DOMAIN-SUFFIX,chat.com
 DOMAIN-SUFFIX,chatgpt.com
@@ -227,6 +227,7 @@ DOMAIN-SUFFIX,gateway.ai.cloudflare.com
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,gemini.gstatic.com
 DOMAIN-SUFFIX,gemma.ai
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,grazie.ai
 DOMAIN-SUFFIX,grazie.aws.intellij.net
 DOMAIN-SUFFIX,grok.x.com
