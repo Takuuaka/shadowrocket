@@ -1,7 +1,7 @@
 # NAME: Proxy (slim)
 # JARVIS self-hosted slim aggregate (v2fly domain-list-community + geoip; SR-style 3-bucket build)
-# UPDATED: 2026-12-29
-# TOTAL: 25611
+# UPDATED: 2026-12-30
+# TOTAL: 25612
 
 DOMAIN,0d.kebhana.mx
 DOMAIN,1337.abcvg.info
@@ -23225,6 +23225,7 @@ DOMAIN-SUFFIX,vmwsalesrewards.com
 DOMAIN-SUFFIX,vmwservices.com
 DOMAIN-SUFFIX,vmwxw.com
 DOMAIN-SUFFIX,vnanchoi.ca
+DOMAIN-SUFFIX,vneshtbank.ru
 DOMAIN-SUFFIX,vnware.net
 DOMAIN-SUFFIX,voa.gov
 DOMAIN-SUFFIX,voaafaanoromoo.com
