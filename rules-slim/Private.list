@@ -1,6 +1,6 @@
 # NAME: Private (slim)
 # JARVIS self-hosted slim aggregate (v2fly domain-list-community + geoip; SR-style 3-bucket build)
-# UPDATED: 2026-12-30
+# UPDATED: 2026-12-31
 # TOTAL: 150
 
 DOMAIN,asusrouter.com
