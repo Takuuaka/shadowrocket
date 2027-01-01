@@ -1,7 +1,7 @@
 # NAME: Proxy (slim)
 # JARVIS self-hosted slim aggregate (v2fly domain-list-community + geoip; SR-style 3-bucket build)
-# UPDATED: 2026-12-31
-# TOTAL: 25620
+# UPDATED: 2027-01-01
+# TOTAL: 25621
 
 DOMAIN,0d.kebhana.mx
 DOMAIN,1337.abcvg.info
@@ -17394,6 +17394,7 @@ DOMAIN-SUFFIX,opensuse.org
 DOMAIN-SUFFIX,opentgc.com
 DOMAIN-SUFFIX,openthread.io
 DOMAIN-SUFFIX,opentimetable.jp
+DOMAIN-SUFFIX,opentor.org
 DOMAIN-SUFFIX,opentracker.xyz
 DOMAIN-SUFFIX,opentrackr.org
 DOMAIN-SUFFIX,opentranslatorstothings.org
