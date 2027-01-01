@@ -1,7 +1,7 @@
 # NAME: Sina
 # JARVIS self-hosted aggregate (SynlenceRule + blackmatrix7, merged & deduped)
-# UPDATED: 2026-12-31
-# TOTAL: 113
+# UPDATED: 2027-01-01
+# TOTAL: 114
 
 DOMAIN-SUFFIX,001wifi.com
 DOMAIN-SUFFIX,1kapp.com
@@ -18,6 +18,7 @@ DOMAIN-SUFFIX,appsina.com
 DOMAIN-SUFFIX,ctws.com.cn
 DOMAIN-SUFFIX,cva.com.cn
 DOMAIN-SUFFIX,dnssina.com
+DOMAIN-SUFFIX,hstong.com
 DOMAIN-SUFFIX,huoxing.com
 DOMAIN-SUFFIX,ikaola.cn
 DOMAIN-SUFFIX,ilangqu.cn
